@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Projeto Final Acessível</title>
+  <style>
+    body {
+      background-color: #fdfdfd;
+      color: #222;
+      font-family: Arial, sans-serif;
+      font-size: 18px;
+      padding: 20px;
+    }
+    nav {
+      margin-bottom: 20px;
+    }
+    a {
+      margin: 0 10px;
+      font-size: 18px;
+      text-decoration: none;
+      color: #0055ff;
+    }
+    .btn {
+      background-color: #0055ff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin: 5px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background-color: #003bb5;
+    }
+  </style>
+</head>
+<body>
+  <h1 role="heading" aria-level="1">Projeto Final Acessível</h1>
+
+  <nav role="navigation" aria-label="Menu principal">
+    <a href="#" aria-current="page">Início</a>
+    <a href="#">Sobre</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <p>Este projeto reúne boas práticas de acessibilidade: fontes claras, cores com contraste, botões navegáveis e atributos ARIA.</p>
+
+  <button class="btn" tabindex="0" aria-label="Clique para iniciar">Começar</button>
+  <button class="btn" tabindex="0" aria-label="Clique para saber mais">Saiba Mais</button>
+</body>
+</html>
